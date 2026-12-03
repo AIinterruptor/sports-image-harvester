@@ -7983,6 +7983,42 @@
       "path": "images/novak_djokovic/Novak_Djokovic_35616983685_.jpg",
       "sha256": "98ae1df5186983745cf36dbb7a373e2b3223c9d9449ea0fc417212c015ea91ab",
       "retrieved_utc": "2026-11-17T13:03:27+00:00"
+    },
+    {
+      "commons_title": "File:Novak Đoković at the 2009 US Open 04.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ANovak_%C4%90okovi%C4%87_at_the_2009_US_Open_04.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Novak_%C4%90okovi%C4%87_at_the_2009_US_Open_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "81e0bf54c5ad40d9b9341b0f5a44bdce22b6220c",
+      "width": 969,
+      "height": 1309,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Christian Mesiano",
+      "credit": "originally posted to Flickr as Novak Djokovic",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/Novak_Đoković_at_the_2009_US_Open_04.jpg",
+      "sha256": "01f39fcb2f078c1885cac4fe64fd671402232c1f20faa6203d78a91c41b74e5c",
+      "retrieved_utc": "2026-12-03T18:06:10+00:00"
+    },
+    {
+      "commons_title": "File:US Open 2009 4th round 340.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AUS_Open_2009_4th_round_340.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/US_Open_2009_4th_round_340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "d58992f3a817560c2bc49f0b4453beaabf3e5a43",
+      "width": 2048,
+      "height": 1360,
+      "mime": "image/jpeg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Edwin  Martinez",
+      "credit": "originally posted to Flickr as US Open 2009 4th round 340",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/US_Open_2009_4th_round_340.jpg",
+      "sha256": "b6e8745f700e823c43c1b49b79d59703cc4b8842551018eb285a97a4c2dcadc2",
+      "retrieved_utc": "2026-12-03T18:06:11+00:00"
     }
   ],
   "Aryna Sabalenka": [
