@@ -233,6 +233,24 @@
       "path": "images/alexandra_eala/Bongbong_Marcos_Alex_Eala_Malacanang_Palace_2026_cropped_.jpg",
       "sha256": "353f7a72eacb68bdc31f48358d33bb23094e5f3096240c4924ca7bed82822c40",
       "retrieved_utc": "2026-10-29T21:01:42+00:00"
+    },
+    {
+      "commons_title": "File:Alex Eala Live Philippine Arena.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AAlex_Eala_Live_Philippine_Arena.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Alex_Eala_Live_Philippine_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "581126d52eb9257f5ad1569e8379c1f1f6549221",
+      "width": 4000,
+      "height": 3000,
+      "mime": "image/jpeg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Hariboneagle927",
+      "credit": "Own work",
+      "attribution_required": false,
+      "athlete": "Alexandra Eala",
+      "path": "images/alexandra_eala/Alex_Eala_Live_Philippine_Arena.jpg",
+      "sha256": "80dd76fac8881219ce8edf2a1b5d5bb27d03198d35e8aafdcf817211a15a501d",
+      "retrieved_utc": "2026-12-08T23:29:52+00:00"
     }
   ],
   "Lamine Yamal": [
@@ -8019,6 +8037,42 @@
       "path": "images/novak_djokovic/US_Open_2009_4th_round_340.jpg",
       "sha256": "b6e8745f700e823c43c1b49b79d59703cc4b8842551018eb285a97a4c2dcadc2",
       "retrieved_utc": "2026-12-03T18:06:11+00:00"
+    },
+    {
+      "commons_title": "File:Flickr - Carine06 - Novak Djokovic.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_Carine06_-_Novak_Djokovic.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Flickr_-_Carine06_-_Novak_Djokovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "d4867bb124e772f9977ec86ea9de79b31f089ac4",
+      "width": 1889,
+      "height": 2621,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Carine06 from UK",
+      "credit": "Novak Djokovic",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/Flickr_-_Carine06_-_Novak_Djokovic.jpg",
+      "sha256": "02ed15e2ab77704ca680bd30c0196f87943f13cc9b186ab44ea079b68e50499f",
+      "retrieved_utc": "2026-12-08T23:30:00+00:00"
+    },
+    {
+      "commons_title": "File:Roland Garros 2015 - Novak Djokovic (22850207444).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ARoland_Garros_2015_-_Novak_Djokovic_%2822850207444%29.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Roland_Garros_2015_-_Novak_Djokovic_%2822850207444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "60f550174494a878e5a94df955730e99095e2b67",
+      "width": 5184,
+      "height": 3456,
+      "mime": "image/jpeg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Fred Romero from Paris, France",
+      "credit": "Roland Garros 2015 - Novak Djokovic",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/Roland_Garros_2015_-_Novak_Djokovic_22850207444_.jpg",
+      "sha256": "bdfbabe1c69fdfceb2c7a42b9513c751f03ac57ce4f7fbf27d18fd07af531573",
+      "retrieved_utc": "2026-12-08T23:30:04+00:00"
     }
   ],
   "Aryna Sabalenka": [
