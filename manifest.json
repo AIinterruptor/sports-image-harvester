@@ -8073,6 +8073,42 @@
       "path": "images/novak_djokovic/Roland_Garros_2015_-_Novak_Djokovic_22850207444_.jpg",
       "sha256": "bdfbabe1c69fdfceb2c7a42b9513c751f03ac57ce4f7fbf27d18fd07af531573",
       "retrieved_utc": "2026-12-08T23:30:04+00:00"
+    },
+    {
+      "commons_title": "File:2024 Summer Olympics men's singles tennis tournament's podium, 2024-08-04 (141).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3A2024_Summer_Olympics_men%27s_singles_tennis_tournament%27s_podium%2C_2024-08-04_%28141%29.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024_Summer_Olympics_men%27s_singles_tennis_tournament%27s_podium%2C_2024-08-04_%28141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "ebcd6112805d0d5cff0c12a872627079d5672451",
+      "width": 4000,
+      "height": 3000,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Like tears in rain",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/2024_Summer_Olympics_men_s_singles_tennis_tournament_s_podium_2024-08-04_141_.jpg",
+      "sha256": "332364f4a8c935eae46ef5a7dc29516f1545c197e797b8fb2ef1b97c4112ce06",
+      "retrieved_utc": "2026-12-09T10:56:41+00:00"
+    },
+    {
+      "commons_title": "File:8-7 40-15... Wimbledon 2019.png",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3A8-7_40-15..._Wimbledon_2019.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/8-7_40-15..._Wimbledon_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "255872205ce1c22f7b96225143b21d496a3d91ae",
+      "width": 2022,
+      "height": 1512,
+      "mime": "image/png",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "LHC88",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/8-7_40-15..._Wimbledon_2019.png",
+      "sha256": "18341d11e97943ea4dd53905471adc35c6d9d4a18799ae9693b45ed84f55af5b",
+      "retrieved_utc": "2026-12-09T10:56:42+00:00"
     }
   ],
   "Aryna Sabalenka": [
@@ -20843,6 +20879,24 @@
       "path": "images/erling_haaland/Paris_Saint-Germain_-_Manchester_City_FC_22_January_2025_772_.jpg",
       "sha256": "eeea42f3ac902e8ddc168a7f0f49b845076cd55ef89c1e49b65ed5c39a8b52bd",
       "retrieved_utc": "2026-12-05T07:17:38+00:00"
+    },
+    {
+      "commons_title": "File:FC RB Salzburg gegen CSKA Sofia (Testspiel 3. Juli 2019) 14.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AFC_RB_Salzburg_gegen_CSKA_Sofia_%28Testspiel_3._Juli_2019%29_14.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/FC_RB_Salzburg_gegen_CSKA_Sofia_%28Testspiel_3._Juli_2019%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "7cb198459cb3519ab7937fd3d640b2ce3e0fb257",
+      "width": 1533,
+      "height": 2441,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Werner100359",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Erling Haaland",
+      "path": "images/erling_haaland/FC_RB_Salzburg_gegen_CSKA_Sofia_Testspiel_3._Juli_2019_14.jpg",
+      "sha256": "0519fbbf0b9649d51d7a89e809edfe570275b5d395898d4966e5ae6c0d859a56",
+      "retrieved_utc": "2026-12-09T10:57:02+00:00"
     }
   ],
   "Harry Kane": [
