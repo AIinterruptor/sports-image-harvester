@@ -22683,6 +22683,24 @@
       "path": "images/jamal_musiala/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_cropped_.jpg",
       "sha256": "925b8707c7fd89681d4c5459c462cc4f20a714ae6e7807fa96b76a0f431eab42",
       "retrieved_utc": "2026-07-07T11:18:46+00:00"
+    },
+    {
+      "commons_title": "File:Joshua Kimmich Nilson Angulo Ecuador v Germany 25 June 2026-085.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AJoshua_Kimmich_Nilson_Angulo_Ecuador_v_Germany_25_June_2026-085.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Joshua_Kimmich_Nilson_Angulo_Ecuador_v_Germany_25_June_2026-085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "3caf0470a1f7aba6455009aec660a161d19f40b2",
+      "width": 5000,
+      "height": 3333,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bryan Berlin",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Jamal Musiala",
+      "path": "images/jamal_musiala/Joshua_Kimmich_Nilson_Angulo_Ecuador_v_Germany_25_June_2026-085.jpg",
+      "sha256": "77700c87d03ccd9c292ec9f3c982564ebe3b079c77b70803c5933e8308a6e564",
+      "retrieved_utc": "2026-12-10T19:30:17+00:00"
     }
   ],
   "Pedri": [
@@ -26329,6 +26347,24 @@
       "path": "images/son_heung_min/Tayvon_Gray_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-136.jpg",
       "sha256": "4f9cb163358c48e144105c4b3c987e45e2ddffc9df39ca905ccb305df3bd363a",
       "retrieved_utc": "2026-12-10T02:50:05+00:00"
+    },
+    {
+      "commons_title": "File:Leo Walta Son Heung-min NYCFC v LAFC 17 October 2026-113.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ALeo_Walta_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-113.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Leo_Walta_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "87418135d0042fee3e261c65a2064d98457dee58",
+      "width": 5000,
+      "height": 3333,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bryan Berlin",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Son Heung-min",
+      "path": "images/son_heung_min/Leo_Walta_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-113.jpg",
+      "sha256": "cf8b45d48ef1f553357d63c88f69ac7fa75162e0efe17e586127808281155226",
+      "retrieved_utc": "2026-12-10T19:30:25+00:00"
     }
   ]
 }
