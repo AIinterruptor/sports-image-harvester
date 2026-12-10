@@ -8109,6 +8109,24 @@
       "path": "images/novak_djokovic/8-7_40-15..._Wimbledon_2019.png",
       "sha256": "18341d11e97943ea4dd53905471adc35c6d9d4a18799ae9693b45ed84f55af5b",
       "retrieved_utc": "2026-12-09T10:56:42+00:00"
+    },
+    {
+      "commons_title": "File:Novak Djokovic vs. Carlos Alcaraz, 2024 Summer Olympics men's singles tennis tournament, 2024-08-04 (461).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ANovak_Djokovic_vs._Carlos_Alcaraz%2C_2024_Summer_Olympics_men%27s_singles_tennis_tournament%2C_2024-08-04_%28461%29.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Novak_Djokovic_vs._Carlos_Alcaraz%2C_2024_Summer_Olympics_men%27s_singles_tennis_tournament%2C_2024-08-04_%28461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "cc1d219a1acb94b25c4f6544bb2a41b86aa4c4b0",
+      "width": 3000,
+      "height": 4000,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Like tears in rain",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/Novak_Djokovic_vs._Carlos_Alcaraz_2024_Summer_Olympics_men_s_singles_tennis_tournament_2024-08-04_461_.jpg",
+      "sha256": "7e2bb12fd62aa88df6b072c07b0df79e95da586a72d2864d5e3851ecf471e989",
+      "retrieved_utc": "2026-12-10T02:49:35+00:00"
     }
   ],
   "Aryna Sabalenka": [
@@ -26275,6 +26293,42 @@
       "path": "images/son_heung_min/Son_Heung-min_Tottenham_Mural.jpg",
       "sha256": "132782ef035eed130acf4063c920e248ba4370d551e884b85e85b1d88c5fa58b",
       "retrieved_utc": "2026-11-27T13:43:59+00:00"
+    },
+    {
+      "commons_title": "File:Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ASon_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "698282fcb949b013e2b5ef7759d036f511067fd7",
+      "width": 3333,
+      "height": 5000,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bryan Berlin",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Son Heung-min",
+      "path": "images/son_heung_min/Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg",
+      "sha256": "6b496d731b86d957c12de53fb06e7605acc02ef6331214250b2cbc2f1ac9ec03",
+      "retrieved_utc": "2026-12-10T02:50:04+00:00"
+    },
+    {
+      "commons_title": "File:Tayvon Gray Son Heung-min NYCFC v LAFC 17 October 2026-136.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ATayvon_Gray_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-136.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tayvon_Gray_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "c7be9c29ee21c952696c038955e02b11ca92d169",
+      "width": 5000,
+      "height": 3333,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bryan Berlin",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Son Heung-min",
+      "path": "images/son_heung_min/Tayvon_Gray_Son_Heung-min_NYCFC_v_LAFC_17_October_2026-136.jpg",
+      "sha256": "4f9cb163358c48e144105c4b3c987e45e2ddffc9df39ca905ccb305df3bd363a",
+      "retrieved_utc": "2026-12-10T02:50:05+00:00"
     }
   ]
 }
