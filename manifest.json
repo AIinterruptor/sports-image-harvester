@@ -8199,6 +8199,42 @@
       "path": "images/novak_djokovic/Paris-FR-75-open_de_tennis-31-5-17-Roland_Garros-Novak_Djokovic-03.jpg",
       "sha256": "f7ec37b678ba05c39920552e4a902c866a8d35d6bd8b0cedb8e061e8d6422a36",
       "retrieved_utc": "2026-12-17T05:33:31+00:00"
+    },
+    {
+      "commons_title": "File:Novak Djokovic and Tomáš Berdych Monte Carlo 2015.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ANovak_Djokovic_and_Tom%C3%A1%C5%A1_Berdych_Monte_Carlo_2015.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Novak_Djokovic_and_Tom%C3%A1%C5%A1_Berdych_Monte_Carlo_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "de0d498357f743bbb845cb7d84279a6c732b84b9",
+      "width": 1502,
+      "height": 847,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ghaly",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/Novak_Djokovic_and_Tomáš_Berdych_Monte_Carlo_2015.jpg",
+      "sha256": "c5a033f7f8b4e1cf57bcd30c0b853dd2ed3c12468d977f02c54c9b4b35d6909d",
+      "retrieved_utc": "2026-12-20T14:18:46+00:00"
+    },
+    {
+      "commons_title": "File:US Open 2009 4th round 448.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AUS_Open_2009_4th_round_448.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Open_2009_4th_round_448.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "e37dd7d87a2f22e30bf81e90ce02a2f5e6ac8c3d",
+      "width": 2048,
+      "height": 1360,
+      "mime": "image/jpeg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Edwin  Martinez",
+      "credit": "originally posted to Flickr as US Open 2009 4th round 448",
+      "attribution_required": true,
+      "athlete": "Novak Djokovic",
+      "path": "images/novak_djokovic/US_Open_2009_4th_round_448.jpg",
+      "sha256": "3535747c5c2a5905eac71a340643fd2e9dbb0e5439bc2a05bac593921b74f4a3",
+      "retrieved_utc": "2026-12-20T14:18:47+00:00"
     }
   ],
   "Aryna Sabalenka": [
