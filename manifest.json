@@ -23061,6 +23061,24 @@
       "path": "images/jamal_musiala/Germany_Starting_XI_Ecuador_v_Germany_25_June_2026-072.jpg",
       "sha256": "4ed36a98460e1bdc49d8c2bdc1efe053e3a5084099ad34c2ed23f4cea2179d05",
       "retrieved_utc": "2026-12-16T03:42:24+00:00"
+    },
+    {
+      "commons_title": "File:Piero Hincapie Leroy Sane Ecuador v Germany 25 June 2026-125.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3APiero_Hincapie_Leroy_Sane_Ecuador_v_Germany_25_June_2026-125.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Piero_Hincapie_Leroy_Sane_Ecuador_v_Germany_25_June_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "ec978de0353710612c38a9bb2d7c3edb8b75e5b4",
+      "width": 5000,
+      "height": 3333,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bryan Berlin",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Jamal Musiala",
+      "path": "images/jamal_musiala/Piero_Hincapie_Leroy_Sane_Ecuador_v_Germany_25_June_2026-125.jpg",
+      "sha256": "aa05dfd9712b74a7fb0fae4d55dbc7128b00b9ba52c0fe6645a92c36eae6ba2a",
+      "retrieved_utc": "2026-12-25T18:40:09+00:00"
     }
   ],
   "Pedri": [
@@ -26743,6 +26761,24 @@
       "path": "images/son_heung_min/Iran_S._Korea_Closer_to_Securing_Spot_in_World_Cup_Tournament_after_Draw_2021-7.jpg",
       "sha256": "f23aa0814fb9dca0c94bd30c90b494e57ff2c3b247b813920a506731a47abd14",
       "retrieved_utc": "2026-12-13T13:03:10+00:00"
+    },
+    {
+      "commons_title": "File:손흥민 토트넘 홋스퍼 저지 (앞).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3A%EC%86%90%ED%9D%A5%EB%AF%BC_%ED%86%A0%ED%8A%B8%EB%84%98_%ED%99%8B%EC%8A%A4%ED%8D%BC_%EC%A0%80%EC%A7%80_%28%EC%95%9E%29.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%EC%86%90%ED%9D%A5%EB%AF%BC_%ED%86%A0%ED%8A%B8%EB%84%98_%ED%99%8B%EC%8A%A4%ED%8D%BC_%EC%A0%80%EC%A7%80_%28%EC%95%9E%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "6d903540744de4d9f4a5b6dd275cd0c209e7bded",
+      "width": 2851,
+      "height": 2851,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Explicit",
+      "credit": "Own work",
+      "attribution_required": true,
+      "athlete": "Son Heung-min",
+      "path": "images/son_heung_min/손흥민_토트넘_홋스퍼_저지_앞_.jpg",
+      "sha256": "0148d73e1ae3cf29155fd77eb868755cbaa05eea169dba8bdbcdf2862ea15530",
+      "retrieved_utc": "2026-12-25T18:40:17+00:00"
     }
   ]
 }
