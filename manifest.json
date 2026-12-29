@@ -25047,6 +25047,24 @@
       "path": "images/federico_valverde/Uruguay_4_-_Bolivia_2_-_Camino_a_Rusia_-_171011-0278-jikatu_23776206608_.jpg",
       "sha256": "672ff6a2d5d4089902e833fd8553ea0ff573049e259e39e0e017b4811f3856f8",
       "retrieved_utc": "2026-07-06T12:16:20+00:00"
+    },
+    {
+      "commons_title": "File:Federico Valverde 02.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AFederico_Valverde_02.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Federico_Valverde_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "11a378530a0ff1bc4a6943cebd35dc8d14623bd4",
+      "width": 640,
+      "height": 640,
+      "mime": "image/jpeg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Asociación Uruguaya de Fútbol",
+      "credit": "https://www.flickr.com/photos/132883014@N07/19553740732/",
+      "attribution_required": true,
+      "athlete": "Federico Valverde",
+      "path": "images/federico_valverde/Federico_Valverde_02.jpg",
+      "sha256": "fac71bd2e31163e5d95f258a8881cc4f9464fb99b71ced11f4644bc86d8fe334",
+      "retrieved_utc": "2026-12-29T02:56:00+00:00"
     }
   ],
   "Christian Pulisic": [
